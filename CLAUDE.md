@@ -8,18 +8,16 @@ This is a Python learning/experimental project for exploring the [AkShare](https
 
 ## Environment Setup
 
-The project uses Python 3 with a virtual environment at `./venv/`, or conda base environment for JupyterLab.
+The project uses conda base environment.
 
 ```bash
-# Create and activate virtual environment
-python3 -m venv venv
-source venv/bin/activate  # macOS/Linux
+# Activate conda base environment
+conda activate base
 
 # Install dependencies (using Tsinghua mirror for faster downloads in China)
 pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 
-# Or use conda base environment for JupyterLab
-conda activate base
+# Start JupyterLab
 jupyter lab
 ```
 
@@ -30,12 +28,8 @@ jupyter lab
 bash quickstart.sh
 
 # Run full demo with optional CSV export
-python akshare_demo.py          # Interactive - prompts to save
 python akshare_demo.py --save   # Save data to CSV files
-python akshare_demo.py --no-save
-
-# Run simple demo only
-python simple_demo.py
+python simple_demo.py           # Run simple demo
 ```
 
 ## Code Structure

@@ -15,31 +15,26 @@
 
 ## 快速开始
 
-### 方式1：一键启动（推荐）
-
-```bash
-bash quickstart.sh
-```
-
-### 方式2：Jupyter Notebook 探索（推荐用于学习）
+### 推荐：Jupyter Notebook 探索
 
 ```bash
 # 使用 conda base 环境
 conda activate base
+
+# 安装依赖（首次运行）
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+# 启动 JupyterLab
 jupyter lab
 
 # 打开 akshare_explore.ipynb 开始探索
 ```
 
-### 方式3：命令行工具
+### 命令行工具
 
 ```bash
-# 激活虚拟环境（不使用 conda）
-python3 -m venv venv
-source venv/bin/activate
-
-# 安装依赖
-pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+# 使用 conda base 环境
+conda activate base
 
 # 运行示例
 python akshare_demo.py --save    # 保存数据为CSV
@@ -132,10 +127,10 @@ plt.show()
 
 ## 环境要求
 
-- Python 3.8+
+- Python 3.8+ (conda base 环境)
 - Pandas 2.0+
 - Matplotlib 3.7+
-- JupyterLab 4+（可选，用于 Notebook 探索）
+- JupyterLab 4+（推荐，用于 Notebook 探索）
 
 ## 常见问题
 
